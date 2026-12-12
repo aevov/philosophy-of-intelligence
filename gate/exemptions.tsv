@@ -4,5 +4,5 @@
 N_DIRECTION	LINEAGE.md	13	precursor	Dates the ruling: the line quotes the description that the owner reversed on 2026-12-12, and does not assert it
 N_DIRECTION	LINEAGE.md	17	precursor	Rule statement: this line enumerates the words that may not describe the relation between the two layers
 N_DIRECTION	README.md	23	precursor	Index row stating the direction of derivation as a prohibition on the inverted reading
-N_DIRECTION	README.md	66	precursor	Section 3 restates the ruling so a reader of the index cannot take the condition set as the origin of the position
+N_DIRECTION	README.md	72	precursor	Section 3 restates the ruling so a reader of the index cannot take the condition set as the origin of the position
 B_PRICE	papers/07_spatial_phase_shifting/paper.md	37	$0.9c$	LaTeX math delimiters around a velocity expressed as a fraction of the speed of light; the surrounding sentence states Joules, not a price

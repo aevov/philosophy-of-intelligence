@@ -62,6 +62,12 @@ runs downward and not upward:
 | 3 | Formal realisation: conditions D-1 to D-4 and SEC-1 to SEC-4, eight delineations, five comparison dossiers | [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) |
 | 4 | Substrate and instrument: the quantum lattice brain models, the evaluation instruments, the specifications | [`aevov/QLBM`](https://github.com/aevov/QLBM), the `Afolabi-LBM-170*` substrate repositories, the neuronance instrument set |
 
+![The four rungs, with the direction this estate refuses to reverse](figures/fig-derivation.png)
+
+The image renders the table above, and this repository carries the file, so the record does not depend on
+another host holding it. The Space publishes the same bytes as its figure and the dataset mirror prints their
+byte count and SHA-256 in `MIRROR.md`; both surfaces are named in [§6](#6-relation-to-the-other-surfaces).
+
 The rule that follows, and that every file here is written against: the formalisation is the realisation of the
 philosophy, so a page may not describe the condition set as the philosophy's origin, precursor or basis. The
 converse is also true and is stated in [ATTRIBUTION.md](ATTRIBUTION.md) §1 — the tradition is not this author's
@@ -120,17 +126,19 @@ and the condition set is rung 3, not rung 2.
 - [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model) and
   [`aevov/QLBM`](https://github.com/aevov/QLBM) — rung 4, where the conditions are applied to named systems.
 - [`wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) —
-  the static Space that renders these documents as pages, generated from this repository's markdown. Its card
-  states which checks the build runs over every page.
+  the static Space that renders these documents as pages, generated from this repository's markdown. It carries
+  the figure of [§3](#3-direction-of-derivation), prints a source SHA-256 on every page, and its card states
+  which checks the build runs.
 - [`wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers)
-  — the Hub dataset mirror of this tree: the twelve markdown files at their repository paths, plus
-  `MIRROR.md` with the byte-for-byte digest table and the derivation figure the Space renders. The mirror's
+  — the Hub dataset mirror of this tree: the twelve markdown files at their repository paths and
+  `figures/fig-derivation.png`, plus `MIRROR.md`, whose digest table prints the byte count, word count and
+  SHA-256 of each of those thirteen files together with the two Hub read routes. The mirror's
   card is this file with Hub metadata above it, so both hosts serve the same sentences. The dataset name
   carries the `-papers` suffix because the Space named above occupies the bare name, and two records of
   different types would make an unprefixed link resolve to whichever the Hub selects.
 - [`Afolabi Unified Framework: papers, instruments and lineage`](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-  — the estate collection, which carries this mirror as an item with a note naming the rung it occupies:
-  rung 2, the stated philosophy, between the root tradition and rung 3, the condition set.
+  — the estate collection, which carries both surfaces above as items, each with a note naming the rung the
+  record occupies: rung 2, the stated philosophy, between the root tradition and rung 3, the condition set.
 
 ---
 
