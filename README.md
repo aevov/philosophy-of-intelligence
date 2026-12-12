@@ -142,9 +142,18 @@ and the condition set is rung 3, not rung 2.
   reconciled and resonance defined in the etymological sense the copy carrying the definition supplies. The
   derivation runs from the papers in this repository to those sentences, so they are a consequence of the
   position and not a premise it takes.
+- [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) — the Space that
+  publishes the rung 4 name question as a record of its own: the substrate class the two brain-model names collide
+  over, the seven rungs of the estate's wave scale read from its ladder manifest, an EEG-derived system placed on
+  a named rung instead of the label being read as a modality, and the cognition and psychological-wellbeing
+  conditions this estate attaches to that class. Every page cites this repository for the position and takes no
+  premise from it. The rung rows come from the estate's wave-ladder manifest and the named placements from the
+  dossiers in [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence); what this
+  repository supplies is the position those rungs are read against.
 - [`Afolabi Unified Framework: papers, instruments and lineage`](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
-  — the estate collection, which carries both surfaces above as items, each with a note naming the rung the
-  record occupies: rung 2, the stated philosophy, between the root tradition and rung 3, the condition set.
+  — the estate collection, 21 items on 12 December 2026, carrying the Space and the dataset mirror above as well as
+  the laws record and the substrate-class record, each with a note naming the rung the record occupies: rung 2 for
+  these papers, the stated philosophy, between the root tradition and rung 3, the condition set.
 
 ---
 
