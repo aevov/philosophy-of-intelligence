@@ -120,9 +120,17 @@ and the condition set is rung 3, not rung 2.
 - [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model) and
   [`aevov/QLBM`](https://github.com/aevov/QLBM) — rung 4, where the conditions are applied to named systems.
 - [`wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence) —
-  the static Space that renders these documents as pages, generated from this repository's markdown.
-- The estate collection on Hugging Face carries this repository's Hub mirror as an item, with a note naming the
-  rung it occupies.
+  the static Space that renders these documents as pages, generated from this repository's markdown. Its card
+  states which checks the build runs over every page.
+- [`wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers)
+  — the Hub dataset mirror of this tree: the twelve markdown files at their repository paths, plus
+  `MIRROR.md` with the byte-for-byte digest table and the derivation figure the Space renders. The mirror's
+  card is this file with Hub metadata above it, so both hosts serve the same sentences. The dataset name
+  carries the `-papers` suffix because the Space named above occupies the bare name, and two records of
+  different types would make an unprefixed link resolve to whichever the Hub selects.
+- [`Afolabi Unified Framework: papers, instruments and lineage`](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
+  — the estate collection, which carries this mirror as an item with a note naming the rung it occupies:
+  rung 2, the stated philosophy, between the root tradition and rung 3, the condition set.
 
 ---
 
