@@ -136,6 +136,12 @@ and the condition set is rung 3, not rung 2.
   card is this file with Hub metadata above it, so both hosts serve the same sentences. The dataset name
   carries the `-papers` suffix because the Space named above occupies the bare name, and two records of
   different types would make an unprefixed link resolve to whichever the Hub selects.
+- [`wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience) — the governance
+  this position produces, published as a static Space: six sentences on machine sentience and sapience, each
+  quoted from one of three PDFs pinned by SHA-256, with the differences between those copies listed rather than
+  reconciled and resonance defined in the etymological sense the copy carrying the definition supplies. The
+  derivation runs from the papers in this repository to those sentences, so they are a consequence of the
+  position and not a premise it takes.
 - [`Afolabi Unified Framework: papers, instruments and lineage`](https://huggingface.co/collections/wpwakanda/afolabi-unified-framework-papers-instruments-and-lineage-6b1aff67ff0d381d3f2c774b)
   — the estate collection, which carries both surfaces above as items, each with a note naming the rung the
   record occupies: rung 2, the stated philosophy, between the root tradition and rung 3, the condition set.
