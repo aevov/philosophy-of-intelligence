@@ -151,6 +151,18 @@ and the condition set is rung 3, not rung 2.
   reconciled and resonance defined in the etymological sense the copy carrying the definition supplies. The
   derivation runs from the papers in this repository to those sentences, so they are a consequence of the
   position and not a premise it takes.
+- [`aevov/cultural-structural-resonance`](https://github.com/aevov/cultural-structural-resonance) and its Hub
+  mirror [`datasets/wpwakanda/cultural-structural-resonance`](https://huggingface.co/datasets/wpwakanda/cultural-structural-resonance)
+  — the record that designates Cultural Structural Resonance and the `.aevGR` language-archive format, dated
+  2026-12-13 and listed 24th in the estate collection on 2026-12-13. It is the surface where the status discipline
+  of [§5](#5-status-labels) is applied to a claim that sits outside the condition set: the record's `STATUS.md`
+  grades each statement as published, specified, implemented as data or having no implementation path, and it
+  marks the two archive claims a reader would otherwise take as delivered — that an archive renders as a spatial
+  object, and that a dormant archive returns to active coupling — as having no implementation path, with the
+  read that decides each verdict named beside it. The relation runs one way. No paper in `papers/` is written
+  against that record and no position here depends on it; what this repository supplies is the coupling claim the
+  record states as a target, and what the record supplies is the register that says what that claim is entitled
+  to do today.
 - [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) — the Space that
   publishes the rung 4 name question as a record of its own: the substrate class the two brain-model names collide
   over, the seven rungs of the estate's wave scale read from its ladder manifest, an EEG-derived system placed on
