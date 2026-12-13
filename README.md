@@ -120,6 +120,15 @@ and the condition set is rung 3, not rung 2.
   biological papers), and the qualifier `Q-LBM`, written `QLBM` in file and repository names, selects the quantum
   lattice reading. Those senses are enumerated in its
   [`delineations/01`](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/01-large-language-model-versus-large-brain-model.md).
+- [`aevov/aevcoin`](https://github.com/aevov/aevcoin) — the settlement record that turns a measured coherence
+  contribution into an entitlement, designated 2026-12-12. It is read below rung 3 of the table in
+  [§3](#3-direction-of-derivation), and it takes its selection quantity from the realisation layer rather than from
+  this repository: its mint rule is defined against the same SEC condition set, for the reason its own paper gives
+  — "a credential that pays for uptime alone would purchase nothing that the framework recognises as cognition",
+  at [`paper/aevcoin-waterchain.md:294-297`](https://github.com/aevov/aevcoin/blob/ff107e81a37c5e64f5a86826f6e00c86d1a5beb2/paper/aevcoin-waterchain.md#L294-L297).
+  The relation runs one way. No position in `papers/` is derived from that record and no claim here depends on it,
+  and what it states about supply, emission schedule or address form is not a claim of this repository, which
+  carries no protocol code and no pricing ([§7](#7-what-this-repository-does-not-contain)).
 - [`aevov/afolabi-unified-framework`](https://github.com/aevov/afolabi-unified-framework) and the
   [`wpwakanda/auf-library`](https://huggingface.co/spaces/wpwakanda/auf-library) Space — the wider AUF corpus, of
   which these seven papers are the philosophy-facing subset.
