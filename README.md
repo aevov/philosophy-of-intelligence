@@ -163,6 +163,25 @@ and the condition set is rung 3, not rung 2.
   against that record and no position here depends on it; what this repository supplies is the coupling claim the
   record states as a target, and what the record supplies is the register that says what that claim is entitled
   to do today.
+- [`aevov/opensi`](https://github.com/aevov/opensi) and its Space
+  [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi) — the estate's platform designation, which
+  names a substrate class rather than a paper, an instrument or a record layer. The designation is
+  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md),
+  read at commit `ec442ce2111a04d607ee997af6a224718d6d098e`, 3,901 bytes, digest prefix `8c131ce544d0ce36`,
+  designated 14 December 2026. The Space serves the same record as pages, at
+  [the record index](https://wpwakanda-opensi.static.hf.space/index.html) and at
+  [the condition summary](https://wpwakanda-opensi.static.hf.space/conditions.html); the Space is cited at its
+  project root, because a page suffix under `/spaces/` on the Hub resolves nowhere. The relation of this
+  repository to that record runs the way [§3](#3-direction-of-derivation) states it: this repository carries the
+  cosmological layer, the physics-of-intelligence record at the head of this list is that position's realisation,
+  and Open SI names the substrate class the realisation runs on. The designation is not where the position comes
+  from, and no paper in `papers/` is written against it. The designation record publishes a definition with a
+  status on every row rather than an exclusion, so the general, commercial and political use of the words by
+  others is not contested there. The estate holds none of the seven conventional domain labels the record reads,
+  and all seven resolve to third parties; the GitHub login `opensi` (an organisation created 2020-03-10) and the
+  Hub profile of the same name are both taken, and the route the estate does use runs through the Quantum Name
+  Service, which a conventional browser does not resolve. What the platform carries of Ifá cosmology is credited
+  in [ATTRIBUTION.md](ATTRIBUTION.md) and is not claimed by it.
 - [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) — the Space that
   publishes the rung 4 name question as a record of its own: the substrate class the two brain-model names collide
   over, the seven rungs of the estate's wave scale read from its ladder manifest, an EEG-derived system placed on
