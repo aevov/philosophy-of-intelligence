@@ -166,8 +166,8 @@ and the condition set is rung 3, not rung 2.
 - [`aevov/opensi`](https://github.com/aevov/opensi) and its Space
   [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi) — the estate's platform designation, which
   names a substrate class rather than a paper, an instrument or a record layer. The designation is
-  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md),
-  read at commit `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0`, 8,681 bytes, digest prefix `4729526054c47d4c`,
+  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md),
+  read at commit `aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5`, 8,681 bytes, digest prefix `4729526054c47d4c`,
   designated 14 December 2026. The Space serves the same record as pages, at
   [the record index](https://wpwakanda-opensi.static.hf.space/index.html) and at
   [the condition summary](https://wpwakanda-opensi.static.hf.space/conditions.html); the Space is cited at its
